@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b741db1abc66f1d49820f441f0d26d17, type: 3}
+  m_Name: Skyline
+  m_EditorClassIdentifier: 
+  id: 100
+  Mark: Skyline
+  Model: GTR
+  Preview_Image: {fileID: 21300000, guid: 60a5dd8a4dca88c4fbfe169a97186c2c, type: 3}
+  TargetDriftScore: 0
+  Config:
+    FL:
+      center_x: 0
+      center_y: -0.08
+      center_z: 0
+      ForwardFriction: 0.4
+      SidewaysFriction: 0.4
+    FR:
+      center_x: 0
+      center_y: -0.08
+      center_z: 0
+      ForwardFriction: 0.4
+      SidewaysFriction: 0.4
+    RL:
+      center_x: 0
+      center_y: -0.08
+      center_z: 0
+      ForwardFriction: 0.5
+      SidewaysFriction: 0
+    RR:
+      center_x: 0
+      center_y: -0.08
+      center_z: 0
+      ForwardFriction: 0.5
+      SidewaysFriction: 0
+    engineSettings:
+      MaxEngineTorque: 800
+      MaxRPM: 7000
+      MinRPM: 700
+      DriveType: 2
+      GearsRatio:
+      - 3.83
+      - 2.36
+      - 1.67
+      - 1.312
+      - 1
+      minRatio: 3.83
+      ReversGearRatio: 4
